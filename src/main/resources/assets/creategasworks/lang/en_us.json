@@ -1,0 +1,13 @@
+{
+  "itemGroup.creategasworks": "Example Mod Tab",
+  "block.creategasworks.example_block": "Example Block",
+  "item.creategasworks.example_item": "Example Item",
+
+  "creategasworks.configuration.title": "Create: Gasworks Configs",
+  "creategasworks.configuration.section.creategasworks.common.toml": "Create: Gasworks Configs",
+  "creategasworks.configuration.section.creategasworks.common.toml.title": "Create: Gasworks Configs",
+  "creategasworks.configuration.items": "Item List",
+  "creategasworks.configuration.logDirtBlock": "Log Dirt Block",
+  "creategasworks.configuration.magicNumberIntroduction": "Magic Number Text",
+  "creategasworks.configuration.magicNumber": "Magic Number"
+}
